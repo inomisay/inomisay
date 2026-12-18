@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/sponsors/inomisay"><img src="https://img.shields.io/badge/Sponsor_me-%E2%99%A5-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white" alt="Sponsor @inomisay on GitHub Sponsors" /></a>
-  <a href="https://inomisay.vercel.app"><img src="https://img.shields.io/badge/Portfolio-inomisay.vercel.app-A371F7?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://inomisay.pages.dev"><img src="https://img.shields.io/badge/Portfolio-inomisay.pages.dev-A371F7?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/yasamin-valishariatpanahi/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
@@ -66,7 +66,7 @@ If something I made saved you time, you can back my open-source work on GitHub S
 
 <p align="left">
   <a href="https://www.linkedin.com/in/yasamin-valishariatpanahi/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://inomisay.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-A371F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://inomisay.pages.dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-A371F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:jmvshp@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://instagram.com/inomisay" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://pinterest.com/inomisay" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Pinterest-BD081C?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest" /></a>
